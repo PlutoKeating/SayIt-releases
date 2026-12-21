@@ -1,15 +1,18 @@
-# 你讲 SayIt — Releases
+# SayIt — Releases
 
-「你讲」（SayIt）Android 版的安装包发布处。源码不公开；本仓库只承载 Release 附件。
+SayIt 各平台安装包的公开存档。源码不在这里；安装请到官网下载页：https://sayit.causally.xyz/download
 
-- 官网与下载页：https://sayit.plutokeating.beer/download
-- 每个版本附 `sayit-<version>-<abi>.apk`（真机用 `arm64-v8a`）与 `SHA256SUMS.txt`。
-- 要求 Android 10（API 29）及以上。
+每个发行（标签 `<产品>-<版本>`）附同一批次的全部文件：
+
+- 各平台安装包（Android、Linux deb 与 Flatpak、macOS、Windows）
+- `batch.json`：批次清单；它的 SHA-256 写在发行正文里，是这一批的身份
+- `sbom.spdx.json`（SPDX 2.3）与 `provenance.intoto.jsonl`（SLSA provenance）
+- `<标签>.accept.<平台>.json` 与截图：晋升正式版前，每个平台在正式版上覆盖安装、启动的验收记录
+
+官网分发的字节与这里的文件相同；官网的 `/api/releases/channels` 列出当前的正式版与预览版。
 
 ---
 
-Release artifacts for SayIt (你讲), the Android app. Source is not public; this repository only hosts release assets.
+Public release record of SayIt. The source is not here; install from the download page: https://sayit.causally.xyz/en/download
 
-- Site and download page: https://sayit.plutokeating.beer/en/download
-- Each release ships `sayit-<version>-<abi>.apk` (use `arm64-v8a` on phones) and `SHA256SUMS.txt`.
-- Requires Android 10 (API 29) or newer.
+Each release (tag `<product>-<version>`) carries the whole batch: the installers for every platform, `batch.json` (its SHA-256, quoted in the release body, identifies the batch), an SPDX SBOM, SLSA provenance, and the acceptance record of every platform (installed over the stable release, launched, screenshot) taken before promotion. The site serves the same bytes; `/api/releases/channels` names the current stable and preview releases.
